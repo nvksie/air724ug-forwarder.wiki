@@ -1,1 +1,1 @@
-Welcome to the air724ug-forwarder wiki!
+[Air724UG 短信转发 & 来电通知 & 语音信箱](https://github.com/nvksie/air724ug-forwarder/wiki/Air724UG-%E7%9F%AD%E4%BF%A1%E8%BD%AC%E5%8F%91-&-%E6%9D%A5%E7%94%B5%E9%80%9A%E7%9F%A5-&-%E8%AF%AD%E9%9F%B3%E4%BF%A1%E7%AE%B1)
